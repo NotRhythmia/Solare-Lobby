@@ -1,6 +1,6 @@
 # Solare-Lobby
 
-Standalone Windows desktop app and live OBS overlay for streamers hosting custom **Arena of Solare** 3v3 lobbies in *Black Desert Online*.
+Standalone desktop app and live OBS overlay for streamers hosting custom **Arena of Solare** 3v3 lobbies in *Black Desert Online*.
 
 ## Download (Windows)
 
@@ -10,9 +10,9 @@ Standalone Windows desktop app and live OBS overlay for streamers hosting custom
 ## Key Features
 
 - **Automated Twitch Chat Sign-Ups:** Viewers use `!join <FamilyName>` and `!leave` to claim or release one of 6 slots (3v3), with full-lobby rejection, duplicate blocking, and chat replies.
-- **Multilingual Family Name Support:** Accepts Thai (including combining marks), Japanese, Korean, Chinese, Cyrillic, Latin, numbers, `_`, and `-`.
+- **Multilingual Family Name Support:** Accepts Thai, Japanese, Korean, Chinese, Russian and other languages.
 - **Streamer Controls:** Manually add or remove players, swap teams, clear slots, randomize teams with a no-repeat guard, and copy exact Family Names in one click.
-- **Live OBS Overlay:** Real-time browser source at `/overlay` with customizable title and Twitch handle visibility.
+- **Live OBS Overlay:** Real-time browser source stream overlay.
 - **Persistent Local State:** Stores lobby state and Twitch auth locally under your app data directory (`%APPDATA%` on Windows).
 
 ## Quick Twitch Setup
