@@ -24,4 +24,4 @@ Standalone desktop app and live OBS overlay for streamers hosting custom **Arena
 
 ## Support Me
 
-YouTube: <https://www.youtube.com/@Rhythmia_>
+YouTube: <https://www.youtube.com/@Rhythmia>
