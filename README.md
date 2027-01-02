@@ -4,12 +4,12 @@ Standalone desktop app and live OBS overlay for streamers hosting custom **Arena
 
 ## Download (Windows)
 
-- **Latest Installer:** [Solare Lobby v1.0.0 Release](https://github.com/NotRhythmia/Solare-Lobby/releases/tag/v1.0.0) — download `Solare.Lobby.Setup.1.0.0.exe` under **Assets**.
-- Run the installer and launch **Solare Lobby Manager**.
+- **Latest Installer:** [Solare Lobby v1.1.0 Release](https://github.com/NotRhythmia/Solare-Lobby/releases/tag/v1.1.0) — download `Solare.Lobby.Setup.1.1.0.exe` under **Assets**.
+- Run the installer and launch **Solare Lobby Manager**. Updating from `v1.0.0`? You can run the `v1.1.0` installer directly without uninstalling first.
 
 ## Key Features
 
-- **Automated Twitch Chat Sign-Ups:** Viewers use `!join <FamilyName>` and `!leave` to claim or release one of 6 slots (3v3), with full-lobby rejection, duplicate blocking, and chat replies.
+- **Practice Mode & Custom Lobbies:** Opens in Practice Mode (Party of 3) by default, with support for automated Twitch chat sign-ups (`!join <FamilyName>` and `!leave`), full-lobby rejection, duplicate blocking, and chat replies.
 - **Multilingual Family Name Support:** Accepts Thai, Japanese, Korean, Chinese, Russian and other languages.
 - **Streamer Controls:** Manually add or remove players, swap teams, clear slots, randomize teams with a no-repeat guard, and copy exact Family Names in one click.
 - **Live OBS Overlay:** Real-time browser source stream overlay.
