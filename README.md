@@ -1,6 +1,6 @@
 # Solare-Lobby
 
-Standalone desktop app and live OBS overlay for streamers hosting custom **Arena of Solare** 3v3 lobbies in *Black Desert Online*.
+Standalone desktop app and live OBS overlay for streamers hosting **Arena of Solare** lobbies in *Black Desert Online*.
 
 ## Download (Windows)
 
